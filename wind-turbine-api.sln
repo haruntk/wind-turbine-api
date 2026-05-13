@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WindTurbine.API", "WindTurbine.API\WindTurbine.API.csproj", "{7BF93871-D801-48D2-9A62-59E06EF12264}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindTurbine.Domain", "WindTurbine.Domain\WindTurbine.Domain.csproj", "{409CDF3F-1742-446D-99D5-E69FBE4BB858}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindTurbine.Application", "WindTurbine.Application\WindTurbine.Application.csproj", "{CDE1359D-F8BC-4E55-882F-62CDD7EDE073}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindTurbine.Infrastructure", "WindTurbine.Infrastructure\WindTurbine.Infrastructure.csproj", "{FEED1CC5-9421-44D0-92D0-DFB54F650253}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7BF93871-D801-48D2-9A62-59E06EF12264}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BF93871-D801-48D2-9A62-59E06EF12264}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BF93871-D801-48D2-9A62-59E06EF12264}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BF93871-D801-48D2-9A62-59E06EF12264}.Release|Any CPU.Build.0 = Release|Any CPU
+		{409CDF3F-1742-446D-99D5-E69FBE4BB858}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{409CDF3F-1742-446D-99D5-E69FBE4BB858}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{409CDF3F-1742-446D-99D5-E69FBE4BB858}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{409CDF3F-1742-446D-99D5-E69FBE4BB858}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CDE1359D-F8BC-4E55-882F-62CDD7EDE073}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDE1359D-F8BC-4E55-882F-62CDD7EDE073}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDE1359D-F8BC-4E55-882F-62CDD7EDE073}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDE1359D-F8BC-4E55-882F-62CDD7EDE073}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FEED1CC5-9421-44D0-92D0-DFB54F650253}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEED1CC5-9421-44D0-92D0-DFB54F650253}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEED1CC5-9421-44D0-92D0-DFB54F650253}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEED1CC5-9421-44D0-92D0-DFB54F650253}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
